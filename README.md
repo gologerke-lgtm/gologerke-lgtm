@@ -5,19 +5,21 @@ I build fast, lightweight, **zero-dependency** Node.js CLI utilities, reverse pr
 
 ---
 
-## 🚀 Zero-Dependency Infrastructure & Ops CLI Suite
+## 🚀 Zero-Dependency Infrastructure & Ops CLI Suite (7 Tools)
 
-Production-tested CLI utilities built purely on native Node.js APIs (`node:http`, `node:crypto`, `node:fs`, `node:test`):
+Production-tested CLI utilities built purely on native Node.js APIs (`node:http`, `node:crypto`, `node:fs`, `node:net`, `node:test`):
 
 | Tool | Description | Verified Benchmark | Repository |
 | :--- | :--- | :--- | :--- |
-| **EnvShield (`v1.1.0`)** | `.env` auditor, `.env.example` generator, secret leak scanner & Git pre-commit hook | Instant zero-dep AST/regex scan | `gologerke-lgtm/envshield` |
+| **EnvShield (`v1.1.0`)** | `.env` auditor, `.env.example` generator, secret leak scanner & Git pre-commit hook | Instant zero-dep scan | `gologerke-lgtm/envshield` |
 | **NanoGate (`v1.0.0`)** | Reverse-proxy API gateway, token-bucket rate limiter & HMAC-SHA256 webhook verifier | **2,428,917 ops/sec** limiter · **86,278 ops/sec** HMAC | `gologerke-lgtm/nanogate` |
 | **NanoCron (`v1.0.0`)** | 5-field cron expression scheduler & exponential-backoff retry daemon | Duplicate-tick safe · zero deps | `gologerke-lgtm/nanocron` |
 | **NanoLog (`v1.0.0`)** | Structured NDJSON/plain-text log tailer, sliding-window error spike detector & webhook alerts | Log-rotation safe byte tailer | `gologerke-lgtm/nanolog` |
 | **NanoKV (`v1.0.0`)** | Persistent append-only log (AOF) key-value store & TTL cache engine with atomic compaction | **365,581 GET ops/sec** · **135,148 SET ops/sec** | `gologerke-lgtm/nanokv` |
+| **NanoPulse (`v1.0.0`)** | HTTP/TCP uptime monitor, latency percentile tracker (`p50`/`p95`/`p99`) & outage alerter | **2,395 ops/sec** (1K-sample window) | `gologerke-lgtm/nanopulse` |
+| **NanoQueue (`v1.0.1`)** | Persistent binary-search priority job queue, worker concurrency pool & dead-letter queue (DLQ) | **14,884 jobs/sec** (with UUID + TTL) | `gologerke-lgtm/nanoqueue` |
 
-> 📦 **Pre-Built Release Bundles & Commercial Licenses:** Available on **Momentum Labs on Whop** (`whop.com`) — including **EnvShield CLI**, **NanoGate**, and the 5-in-1 Zero-Dependency Node.js Ops Suite (`v2.0.0`).
+> 📦 **Pre-Built Release Bundles & Commercial Licenses:** Available on **Momentum Labs on Whop** (`whop.com`) — including **EnvShield CLI**, **NanoGate**, and the 7-in-1 Zero-Dependency Node.js Ops Suite (`v4.0.0`).
 
 ---
 
@@ -36,11 +38,3 @@ Production-tested CLI utilities built purely on native Node.js APIs (`node:http`
 ## 📱 Android & Systems Tooling
 
 - **`android-dev-bridge`** — Zero-dependency Android `boot.img` validator, Fastboot staging tool, and `AVB0` (`vbmeta`) rollback index inspector (`25/25` unit & CLI tests passing).
-
----
-
-## 🤝 Hire Me for Custom Backend & Automation Work
-
-Need a custom Node.js REST API, webhook integration, CLI automation tool, or rapid backend bug fix?
-- **GitHub:** `@gologerke-lgtm`
-- **Digital Tools Store:** `whop.com`
