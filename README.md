@@ -1,6 +1,9 @@
 # Hi, I'm Gologer (`@gologerke-lgtm`) 👋
 
-Full-stack JavaScript & systems developer building **zero-dependency Node.js libraries**, **developer CLI tools**, and **offline-first mobile apps**.
+Full-stack JavaScript & systems developer building **zero-dependency Node.js frameworks**, **developer CLI tools**, and **offline-first mobile apps**.
+
+## 🧠 Flagship Framework
+- **[nano-core](https://github.com/gologerke-lgtm/nano-core)** — Unified zero-dependency Node.js microservice runtime and CLI wiring `nano-http`, `nano-jwt`, `nano-regex`, `nano-state`, `nano-pool`, `nano-saga`, and `nano-merkle` into a single JWT-authenticated, tamper-evident execution engine.
 
 ## 📱 Featured Android App
 - **[PesaPulse](https://github.com/gologerke-lgtm/pesapulse-app)** — Offline-first personal expense & budget tracker built with Capacitor, featuring an instant M-Pesa SMS paste-parser, daily safe-to-spend pace gauge, recurring bills, and CSV/JSON backups.
@@ -14,6 +17,7 @@ Full-stack JavaScript & systems developer building **zero-dependency Node.js lib
 ## 🧩 Zero-Dependency `nano-*` Ecosystem
 | Category | Libraries |
 | :--- | :--- |
+| **Core Runtime** | `nano-core` |
 | **Networking & Auth** | `nano-http` • `nano-jwt` • `nanogate` • `nano-webhook-relay` |
 | **State, Data & Storage** | `nano-state` • `nano-pool` • `nanokv` • `nanosqlite-api` • `nano-merkle` |
 | **Reliability & Workflows** | `nano-saga` • `nanoqueue` • `nanocron` • `envshield` |
