@@ -12,7 +12,7 @@ Full-stack JavaScript & systems developer building **zero-dependency Node.js fra
 - **[MatatuPulse](https://github.com/gologerke-lgtm/matatupulse-app)** — Offline Nairobi matatu route, stage & peak/off-peak fare calculator with custom route builder and daily commute fare log.
 
 ## ⚡ Featured Developer & Backend Tools
-- **[nano-ws](https://github.com)** — Zero-dependency RFC 6455 WebSocket server, pub/sub topic broker & live chat UI.
+- **[nano-ws](https://github.com/gologerke-lgtm/nano-ws)** — Zero-dependency RFC 6455 WebSocket server, pub/sub topic broker & live chat UI.
 - **[nano-db](https://github.com/gologerke-lgtm/nano-db)** — Zero-dependency embedded document database with append-only WAL persistence, O(1) secondary indexes, query operators & live web studio.
 - **[nano-cron](https://github.com/gologerke-lgtm/nano-cron)** — Zero-dependency cron job scheduler, persistent task runner & live web dashboard.
 - **[nano-rate-limit](https://github.com/gologerke-lgtm/nano-rate-limit)** — Zero-dependency token-bucket & sliding-window rate limiter, reverse-proxy guard & live traffic simulator.
