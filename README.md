@@ -7,27 +7,20 @@ Full-stack JavaScript & systems developer building **zero-dependency Node.js fra
 ## 🧠 Flagship Framework
 - **[nano-core](https://github.com/gologerke-lgtm/nano-core)** — Unified zero-dependency Node.js microservice runtime and CLI wiring `nano-http`, `nano-jwt`, `nano-regex`, `nano-state`, `nano-pool`, `nano-saga`, and `nano-merkle` into a single JWT-authenticated, tamper-evident execution engine.
 
-## 📱 Featured Android App
+## 📱 Featured Android Apps
 - **[PesaPulse](https://github.com/gologerke-lgtm/pesapulse-app)** — Offline-first personal expense & budget tracker built with Capacitor, featuring an instant M-Pesa SMS paste-parser, daily safe-to-spend pace gauge, recurring bills, and CSV/JSON backups.
+- **[MatatuPulse](https://github.com/gologerke-lgtm/matatupulse-app)** — Offline Nairobi matatu route, stage & peak/off-peak fare calculator with custom route builder and daily commute fare log.
 
 ## ⚡ Featured Developer & Backend Tools
+- **[nano-db](https://github.com/gologerke-lgtm/nano-db)** — Zero-dependency embedded document database with append-only WAL persistence, O(1) secondary indexes, query operators & live web studio.
+- **[nano-cron](https://github.com/gologerke-lgtm/nano-cron)** — Zero-dependency cron job scheduler, persistent task runner & live web dashboard.
+- **[nano-rate-limit](https://github.com/gologerke-lgtm/nano-rate-limit)** — Zero-dependency token-bucket & sliding-window rate limiter, reverse-proxy guard & live traffic simulator.
+- **[nano-mock-api](https://github.com/gologerke-lgtm/nano-mock-api)** — Zero-dependency stateful JSON REST API mock server with persistence, search filtering & live playground.
 - **[nano-git-pulse](https://github.com/gologerke-lgtm/nano-git-pulse)** — Zero-dependency multi-repo Git status auditor, 7-day commit velocity tracker & live workspace dashboard.
 - **[nano-env-sync](https://github.com/gologerke-lgtm/nano-env-sync)** — Zero-dependency `.env` secret leak scanner, AES-256-GCM encrypted vault & diff dashboard.
 - **[nano-docs](https://github.com/gologerke-lgtm/nano-docs)** — Zero-dependency static Markdown documentation generator & live dev server powering the [Nano Ecosystem Portal](https://gologerke-lgtm.github.io/nano-portal/).
-- **[nano-load](https://github.com/gologerke-lgtm/nano-load)** — Zero-dependency HTTP API load tester & live benchmarker with `p50`/`p95`/`p99` latency percentiles and throughput metrics.
+- **[nano-load](https://github.com/gologerke-lgtm/nano-load)** — Zero-dependency HTTP API load tester & live benchmarker with `p50`/`p95`/`p99` latency percentiles.
 - **[nano-webhook-relay](https://github.com/gologerke-lgtm/nano-webhook-relay)** — Zero-dependency Webhook Inspector, HMAC-SHA256 Verifier, Replay Server & SSE live dashboard.
-- **[nano-pulse-monitor](https://github.com/gologerke-lgtm/nano-pulse-monitor)** — Real-time SSE Node.js system monitor for CPU, memory, and load telemetry.
-- **[nano-backend-suite](https://github.com/gologerke-lgtm/nano-backend-suite)** — Unified 4-in-1 zero-dependency Node.js backend toolkit (REST API, webhook worker, system audit, and crypto/2FA CLI).
-- **[android-dev-bridge](https://github.com/gologerke-lgtm/android-dev-bridge)** — Node.js Android device inspector, ADB/Fastboot helper, and `AVB0` (`vbmeta`) header parser.
-
-## 🧩 Zero-Dependency `nano-*` Ecosystem
-| Category | Libraries |
-| :--- | :--- |
-| **Core Runtime** | `nano-core` |
-| **Networking & Auth** | `nano-rate-limit` • `nano-mock-api` • `nano-http` • `nano-jwt` • `nanogate` • `nano-webhook-relay` |
-| **State, Data & Storage** | `nano-state` • `nano-pool` • `nanokv` • `nanosqlite-api` • `nano-merkle` |
-| **Security, Git & Workflows** | `nano-env-sync` • `nano-git-pulse` • `nano-saga` • `nanoqueue` • `nanocron` • `envshield` |
-| **Docs, Benchmarking & Validation** | `nano-docs` • `nano-load` • `nano-regex` • `nanoschema` • `nanolog` • `nanopulse` • `nanobench` |
 
 ## 🛠 Core Stack
 `JavaScript (ES2024)` • `Node.js (Zero-Dependency)` • `Capacitor / Android` • `Python` • `Linux / WSL2` • `Git & GitHub Actions`
