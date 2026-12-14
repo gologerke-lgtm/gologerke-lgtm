@@ -1,27 +1,23 @@
-# Hi, I'm Gologer (`@gologerke-lgtm`) 👋
+# Hi, I'm gologerke-lgtm
 
-Full-stack JavaScript & systems developer building **zero-dependency Node.js frameworks**, **developer CLI tools**, and **offline-first mobile apps**.
+Systems developer building **zero-dependency Node.js** tools for security auditing, network reconnaissance, load benchmarking, and real-time service telemetry.
 
-> 📚 **Live Ecosystem Documentation:** [Browse & Search All 50 `nano-*` Projects](https://gologerke-lgtm.github.io/nano-portal/)
+## The `nano-*` DevSecOps Ecosystem
 
-## 🧠 Flagship Framework
-- **[nano-core](https://github.com/gologerke-lgtm/nano-core)** — Unified zero-dependency Node.js microservice runtime and CLI wiring `nano-http`, `nano-jwt`, `nano-regex`, `nano-state`, `nano-pool`, `nano-saga`, and `nano-merkle` into a single JWT-authenticated, tamper-evident execution engine.
+Every tool in this suite runs on pure Node.js built-ins with zero external runtime dependencies and automated CI across Node 22 and Node 24:
 
-## 📱 Featured Android Apps
-- **[PesaPulse](https://github.com/gologerke-lgtm/pesapulse-app)** — Offline-first personal expense & budget tracker built with Capacitor, featuring an instant M-Pesa SMS paste-parser, daily safe-to-spend pace gauge, recurring bills, and CSV/JSON backups.
-- **[MatatuPulse](https://github.com/gologerke-lgtm/matatupulse-app)** — Offline Nairobi matatu route, stage & peak/off-peak fare calculator with custom route builder and daily commute fare log.
+| Repository | Purpose | CI Status |
+| :--- | :--- | :--- |
+| **[nano-ops-cli](https://github.com/gologerke-lgtm/nano-ops-cli)** | Unified DevSecOps CLI orchestrating static scans, recon, load benchmarks, and live telemetry | [![CI](https://github.com/gologerke-lgtm/nano-ops-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-ops-cli/actions/workflows/ci.yml) |
+| **[nano-shield](https://github.com/gologerke-lgtm/nano-shield)** | Static security scanner, secret detector, and runtime HTTP rate-limiting shield | [![CI](https://github.com/gologerke-lgtm/nano-shield/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-shield/actions/workflows/ci.yml) |
+| **[nano-recon](https://github.com/gologerke-lgtm/nano-recon)** | TCP port scanner, HTTP security header auditor, and endpoint prober | [![CI](https://github.com/gologerke-lgtm/nano-recon/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-recon/actions/workflows/ci.yml) |
+| **[nano-bench](https://github.com/gologerke-lgtm/nano-bench)** | Concurrent HTTP load generator and latency percentile (p50/p95/p99) benchmarking engine | [![CI](https://github.com/gologerke-lgtm/nano-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-bench/actions/workflows/ci.yml) |
+| **[nano-pulse-monitor](https://github.com/gologerke-lgtm/nano-pulse-monitor)** | Real-time system telemetry dashboard and shielded HTTP endpoint monitor | [![CI](https://github.com/gologerke-lgtm/nano-pulse-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-pulse-monitor/actions/workflows/ci.yml) |
 
-## ⚡ Featured Developer & Backend Tools
-- **[nano-ws](https://github.com/gologerke-lgtm/nano-ws)** — Zero-dependency RFC 6455 WebSocket server, pub/sub topic broker & live chat UI.
-- **[nano-db](https://github.com/gologerke-lgtm/nano-db)** — Zero-dependency embedded document database with append-only WAL persistence, O(1) secondary indexes, query operators & live web studio.
-- **[nano-cron](https://github.com/gologerke-lgtm/nano-cron)** — Zero-dependency cron job scheduler, persistent task runner & live web dashboard.
-- **[nano-rate-limit](https://github.com/gologerke-lgtm/nano-rate-limit)** — Zero-dependency token-bucket & sliding-window rate limiter, reverse-proxy guard & live traffic simulator.
-- **[nano-mock-api](https://github.com/gologerke-lgtm/nano-mock-api)** — Zero-dependency stateful JSON REST API mock server with persistence, search filtering & live playground.
-- **[nano-git-pulse](https://github.com/gologerke-lgtm/nano-git-pulse)** — Zero-dependency multi-repo Git status auditor, 7-day commit velocity tracker & live workspace dashboard.
-- **[nano-env-sync](https://github.com/gologerke-lgtm/nano-env-sync)** — Zero-dependency `.env` secret leak scanner, AES-256-GCM encrypted vault & diff dashboard.
-- **[nano-docs](https://github.com/gologerke-lgtm/nano-docs)** — Zero-dependency static Markdown documentation generator & live dev server powering the [Nano Ecosystem Portal](https://gologerke-lgtm.github.io/nano-portal/).
-- **[nano-load](https://github.com/gologerke-lgtm/nano-load)** — Zero-dependency HTTP API load tester & live benchmarker with `p50`/`p95`/`p99` latency percentiles.
-- **[nano-webhook-relay](https://github.com/gologerke-lgtm/nano-webhook-relay)** — Zero-dependency Webhook Inspector, HMAC-SHA256 Verifier, Replay Server & SSE live dashboard.
+## Quick Start
 
-## 🛠 Core Stack
-`JavaScript (ES2024)` • `Node.js (Zero-Dependency)` • `Capacitor / Android` • `Python` • `Linux / WSL2` • `Git & GitHub Actions`
+~~~bash
+git clone https://github.com/gologerke-lgtm/nano-ops-cli.git
+cd nano-ops-cli && npm link
+nano-ops doctor --repo . --url http://localhost:4100/health
+~~~
