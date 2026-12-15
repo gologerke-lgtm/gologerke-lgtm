@@ -6,6 +6,7 @@ Building zero-dependency systems software, storage engines, consensus protocols,
 
 | Project | Description | Core Concepts |
 | :--- | :--- | :--- |
+| **[nano-kv-cluster](https://github.com/gologerke-lgtm/nano-kv-cluster)** | Distributed Raft-replicated Key-Value cluster over HTTP with WAL storage | Multi-port `node:http` Raft, CRC32 WAL recovery, follower-to-leader forwarding |
 | **[nano-wal-db](https://github.com/gologerke-lgtm/nano-wal-db)** | Append-only Write-Ahead Log key-value store with CLI & benchmarks | IEEE 802.3 CRC32 framing, torn-write tail recovery, atomic `.tmp` compaction |
 | **[nano-lsm-tree](https://github.com/gologerke-lgtm/nano-lsm-tree)** | Log-Structured Merge-Tree storage engine | Sorted MemTable, double-hashed Bloom filters, sparse-indexed SSTables, compaction |
 | **[nano-raft-lite](https://github.com/gologerke-lgtm/nano-raft-lite)** | Raft consensus state machine & deterministic fault simulator | Leader election, log replication, network partition healing, split-brain rollback |
