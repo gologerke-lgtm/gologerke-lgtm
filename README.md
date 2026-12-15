@@ -11,6 +11,7 @@ Building zero-dependency systems software, storage engines, consensus protocols,
 | **[nano-lsm-tree](https://github.com/gologerke-lgtm/nano-lsm-tree)** | Log-Structured Merge-Tree storage engine | Sorted MemTable, double-hashed Bloom filters, sparse-indexed SSTables, compaction |
 | **[nano-raft-lite](https://github.com/gologerke-lgtm/nano-raft-lite)** | Raft consensus state machine & deterministic fault simulator | Leader election, log replication, network partition healing, split-brain rollback |
 | **[nano-dns-server](https://github.com/gologerke-lgtm/nano-dns-server)** | RFC 1035 binary DNS codec & caching UDP resolver | `0xC0` pointer decompression, wildcard zones, TTL cache, UDP forwarding |
+| **[nano-tls-proxy](https://github.com/gologerke-lgtm/nano-tls-proxy)** | SNI-inspecting TCP/TLS passthrough proxy & stream router | Raw TLS `ClientHello` SNI parsing, wildcard routing, lossless byte replay |
 | **[nano-load-balancer](https://github.com/gologerke-lgtm/nano-load-balancer)** | Layer-7 HTTP Reverse Proxy & Load Balancer | Round-robin, weighted, least-connections, consistent hash ring, `/health` probing |
 | **[nano-cron-scheduler](https://github.com/gologerke-lgtm/nano-cron-scheduler)** | 5/6-field Cron parser & resilient async job runner | `nextRun()` solver, overlap locking, exponential retry backoff, jitter |
 | **[nano-http-router](https://github.com/gologerke-lgtm/nano-http-router)** | Radix-Tree HTTP router & composable onion middleware server | Priority prefix tree (`static > :param > *wildcard`), `405 Allow`, JSON helpers |
