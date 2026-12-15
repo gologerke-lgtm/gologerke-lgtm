@@ -12,6 +12,7 @@ Building zero-dependency systems software, storage engines, consensus protocols,
 | **[nano-lsm-tree](https://github.com/gologerke-lgtm/nano-lsm-tree)** | Log-Structured Merge-Tree storage engine | Sorted MemTable, double-hashed Bloom filters, sparse-indexed SSTables, compaction |
 | **[nano-raft-lite](https://github.com/gologerke-lgtm/nano-raft-lite)** | Raft consensus state machine & deterministic fault simulator | Leader election, log replication, network partition healing, split-brain rollback |
 | **[nano-resp-server](https://github.com/gologerke-lgtm/nano-resp-server)** | Redis-compatible RESP2 TCP server & streaming wire parser | Fragment-safe RESP2 codec, TTL keys, Lists, Hashes, Pub/Sub over `node:net` |
+| **[nano-trace-otel](https://github.com/gologerke-lgtm/nano-trace-otel)** | W3C Trace Context distributed tracer & ASCII waterfall visualizer | `traceparent` propagation, `AsyncLocalStorage` spans, HTTP middleware |
 | **[nano-dns-server](https://github.com/gologerke-lgtm/nano-dns-server)** | RFC 1035 binary DNS codec & caching UDP resolver | `0xC0` pointer decompression, wildcard zones, TTL cache, UDP forwarding |
 | **[nano-tls-proxy](https://github.com/gologerke-lgtm/nano-tls-proxy)** | SNI-inspecting TCP/TLS passthrough proxy & stream router | Raw TLS `ClientHello` SNI parsing, wildcard routing, lossless byte replay |
 | **[nano-load-balancer](https://github.com/gologerke-lgtm/nano-load-balancer)** | Layer-7 HTTP Reverse Proxy & Load Balancer | Round-robin, weighted, least-connections, consistent hash ring, `/health` probing |
