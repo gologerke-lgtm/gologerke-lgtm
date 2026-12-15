@@ -11,3 +11,5 @@ Building zero-dependency systems software, storage engines, consensus protocols,
 | **[nano-raft-lite](https://github.com/gologerke-lgtm/nano-raft-lite)** | Raft consensus state machine & deterministic fault simulator | Leader election, log replication, network partition healing, split-brain rollback |
 | **[nano-dns-server](https://github.com/gologerke-lgtm/nano-dns-server)** | RFC 1035 binary DNS codec & caching UDP resolver | `0xC0` pointer decompression, wildcard zones, TTL cache, UDP forwarding |
 | **[nano-cron-scheduler](https://github.com/gologerke-lgtm/nano-cron-scheduler)** | 5/6-field Cron parser & resilient async job runner | `nextRun()` solver, overlap locking, exponential retry backoff, jitter |
+| **[nano-http-router](https://github.com/gologerke-lgtm/nano-http-router)** | Radix-Tree HTTP router & composable onion middleware server | Priority prefix tree (`static > :param > *wildcard`), `405 Allow`, JSON helpers |
+| **[nano-circuit-breaker](https://github.com/gologerke-lgtm/nano-circuit-breaker)** | Fault-tolerance library with Circuit Breaker & Bulkhead limiter | `CLOSED/OPEN/HALF_OPEN` sliding window, per-call timeouts, semaphore queue |
