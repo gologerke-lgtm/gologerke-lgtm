@@ -13,3 +13,4 @@ Building zero-dependency systems software, storage engines, consensus protocols,
 | **[nano-cron-scheduler](https://github.com/gologerke-lgtm/nano-cron-scheduler)** | 5/6-field Cron parser & resilient async job runner | `nextRun()` solver, overlap locking, exponential retry backoff, jitter |
 | **[nano-http-router](https://github.com/gologerke-lgtm/nano-http-router)** | Radix-Tree HTTP router & composable onion middleware server | Priority prefix tree (`static > :param > *wildcard`), `405 Allow`, JSON helpers |
 | **[nano-circuit-breaker](https://github.com/gologerke-lgtm/nano-circuit-breaker)** | Fault-tolerance library with Circuit Breaker & Bulkhead limiter | `CLOSED/OPEN/HALF_OPEN` sliding window, per-call timeouts, semaphore queue |
+| **[nano-rate-limiter](https://github.com/gologerke-lgtm/nano-rate-limiter)** | Multi-algorithm rate limiter & HTTP 429 middleware | Token Bucket, Sliding Window Counter, GCRA theoretical arrival time |
