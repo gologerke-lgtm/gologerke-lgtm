@@ -1,25 +1,13 @@
-# Hi, I'm gologerke-lgtm
+# Hi, I'm gologerke-lgtm 👋
 
-Systems developer building **zero-dependency Node.js** tools for security auditing, network reconnaissance, load benchmarking, and real-time service telemetry.
+Building zero-dependency systems software, storage engines, consensus protocols, and network tools in modern Node.js.
 
-## The `nano-*` DevSecOps Ecosystem
+## Zero-Dependency `nano-*` Systems Suite
 
-Every tool in this suite runs on pure Node.js built-ins with zero external runtime dependencies and automated CI across Node 22 and Node 24:
-
-| Repository | Purpose | CI Status |
+| Project | Description | Core Concepts |
 | :--- | :--- | :--- |
-| **[nano-ops-cli](https://github.com/gologerke-lgtm/nano-ops-cli)** | Unified DevSecOps CLI orchestrating static scans, recon, load benchmarks, and live telemetry | [![CI](https://github.com/gologerke-lgtm/nano-ops-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-ops-cli/actions/workflows/ci.yml) |
-| **[nano-shield](https://github.com/gologerke-lgtm/nano-shield)** | Static security scanner, secret detector, and runtime HTTP rate-limiting shield | [![CI](https://github.com/gologerke-lgtm/nano-shield/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-shield/actions/workflows/ci.yml) |
-| **[nano-recon](https://github.com/gologerke-lgtm/nano-recon)** | TCP port scanner, HTTP security header auditor, and endpoint prober | [![CI](https://github.com/gologerke-lgtm/nano-recon/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-recon/actions/workflows/ci.yml) |
-| **[nano-bench](https://github.com/gologerke-lgtm/nano-bench)** | Concurrent HTTP load generator and latency percentile (p50/p95/p99) benchmarking engine | [![CI](https://github.com/gologerke-lgtm/nano-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-bench/actions/workflows/ci.yml) |
-| **[nano-audit](https://github.com/gologerke-lgtm/nano-audit)** | Supply-chain, `package.json`, and lockfile security auditor | [![CI](https://github.com/gologerke-lgtm/nano-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-audit/actions/workflows/ci.yml) |
-| **[nano-chaos](https://github.com/gologerke-lgtm/nano-chaos)** | HTTP fault-injection and resilience testing proxy | [![CI](https://github.com/gologerke-lgtm/nano-chaos/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-chaos/actions/workflows/ci.yml) |
-| **[nano-pulse-monitor](https://github.com/gologerke-lgtm/nano-pulse-monitor)** | Real-time system telemetry dashboard and shielded HTTP endpoint monitor | [![CI](https://github.com/gologerke-lgtm/nano-pulse-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-pulse-monitor/actions/workflows/ci.yml) |
-
-## Quick Start
-
-~~~bash
-git clone https://github.com/gologerke-lgtm/nano-ops-cli.git
-cd nano-ops-cli && npm link
-nano-ops doctor --repo . --url http://localhost:4100/health
-~~~
+| **[nano-wal-db](https://github.com)** | Append-only Write-Ahead Log key-value store with CLI & benchmarks | IEEE 802.3 CRC32 framing, torn-write tail recovery, atomic `.tmp` compaction |
+| **[nano-lsm-tree](https://github.com)** | Log-Structured Merge-Tree storage engine | Sorted MemTable, double-hashed Bloom filters, sparse-indexed SSTables, compaction |
+| **[nano-raft-lite](https://github.com)** | Raft consensus state machine & deterministic fault simulator | Leader election, log replication, network partition healing, split-brain rollback |
+| **[nano-dns-server](https://github.com)** | RFC 1035 binary DNS codec & caching UDP resolver | `0xC0` pointer decompression, wildcard zones, TTL cache, UDP forwarding |
+| **[nano-cron-scheduler](https://github.com)** | 5/6-field Cron parser & resilient async job runner | `nextRun()` solver, overlap locking, exponential retry backoff, jitter |
